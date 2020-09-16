@@ -17,6 +17,7 @@
 * Documentações
 * Erros comuns de codificação
 * Estrutura de diretórios
+* Frontend
 * Padronização de código
 * Padronização de criação de branches
 * Padronização de commits
