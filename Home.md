@@ -2,7 +2,6 @@
 
 **1. Sobre o Construtor de Vendas (CV)**
 
-* Contatos
 * História
 
 **2. Ambiente de Desenvolvimento**
