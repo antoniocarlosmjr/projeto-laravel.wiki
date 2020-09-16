@@ -6,7 +6,7 @@
 **2. Ambiente de Desenvolvimento**
 
 * Configurando o Git
-* Configurando Docker
+* [Configurando Docker]() - [**Repositório**](https://github.com/Construtor-de-Vendas/Ambiente-Docker)
 * Configurando phpstorm - (opcional)
 * Configurações de rede local]()
 
@@ -28,13 +28,13 @@
 
 **5. Conteúdos úteis**
 
+* [Simulações - Vuejs]()
+
 **6. Conteúdos avançados**
 
 
-Como criar uma CRUD
 Laravel + Plesk
-Status Code
+
 Doctrine Migrations
-Simulações - Vuejs
-Ambiente Docker - repositório
+
 
