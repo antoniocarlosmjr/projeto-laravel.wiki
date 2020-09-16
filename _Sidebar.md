@@ -2,22 +2,39 @@
 
 * Contatos
 * História
-* Nós acreditamos
 
 **2. Ambiente de Desenvolvimento**
 
-* [Configurando o Git]() - _pendente_
-* [Configurando Docker]()
-* [Configurando phpstorm - (opcional)]()
-* [Configurações de rede local]()
+* Configurando o Git
+* Configurando Docker
+* Configurando phpstorm - (opcional)
+* Configurações de rede local]()
 
 **3. Padrões, documentações e boas práticas**
 
+* Documentações
+* Erros comuns de codificação
+* Estrutura de diretórios
+* Padronização de código
+* Padronização de criação de branches
+* Padronização de commits
+* Padronização de nomenclatura para banco de dados (migrations)
+* Padronização de nomenclatura para métodos
+
 **4. Construtor de Vendas**
 
-* Como criar uma CRUD
+* [Como criar uma CRUD]()
+* [Como criar permissão no perfil do usuário administrativo]()
 
 **5. Conteúdos úteis**
 
-**6.
+**6. Conteúdos avançados**
+
+
+Como criar uma CRUD
+Laravel + Plesk
+Status Code
+Doctrine Migrations
+Simulações - Vuejs
+Ambiente Docker - repositório
 
