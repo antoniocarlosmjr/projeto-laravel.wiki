@@ -1,4 +1,3 @@
-### Bem vindo ao Wiki do Construtor de Vendas!
 
 **1. Sobre o Construtor de Vendas (CV)**
 
