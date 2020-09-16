@@ -32,12 +32,11 @@
 **5. Conteúdos úteis**
 
 * [Simulações - Vuejs]()
+* [Doctrine Migrations]()
 
 **6. Conteúdos avançados**
 
+* [Laravel + Plesk]()
 
-Laravel + Plesk
-
-Doctrine Migrations
 
 
